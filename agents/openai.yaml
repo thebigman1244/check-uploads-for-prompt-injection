@@ -1,0 +1,3 @@
+interface:
+  display_name: "Check Uploads for Prompt Injection"
+  short_description: "Check uploads for hidden or unrelated instructions"
