@@ -21,11 +21,11 @@ python -m pip install PyMuPDF
 python scripts/check_pdf_visibility.py -- worksheet.pdf
 ```
 
-The helper reads a local PDF and returns page numbers and visibility clues as JSON. It does not print extracted text or contact a network service. The skill asks Codex to use the available preview, extraction, or static rendering if the helper cannot run.
+The helper reads a local PDF and returns page numbers and visibility clues as JSON. It does not print extracted text or contact a network service. A partial report preserves findings from readable pages and identifies pages the parser could not inspect. A repaired file can also produce a partial report. If the helper cannot run, Codex uses the available preview, extraction, or static rendering.
 
 ## Scope
 
-The helper finds some visibility anomalies. Codex still checks the meaning and context of the material. Benign OCR layers or light-colored design text may be flagged. Some hidden content, including text concealed by other page elements or present only in inaccessible layers, may evade the helper. Office files, images, and other formats rely on the attachment readers and preview available to Codex. Automatic skill selection is model-driven, and the skill runs during a Codex turn.
+The helper points to pages that need a closer look. It checks text size, opacity, light ink, page bounds, some paint overlaps, large images mixed with text, annotations, and form fields. Its overlap check uses paint bounds and order. Shapes may be transparent or have gaps, and a partially covered line may go unflagged. Codex compares the rendering with the underlying material to interpret those cues. Benign OCR and light text on a dark background are common examples. Other formats depend on the attachment readers available to Codex. Automatic skill selection is model-driven, and the skill runs during a Codex turn.
 
 ## Test locally
 
@@ -33,4 +33,4 @@ The helper finds some visibility anomalies. Codex still checks the meaning and c
 python -B -m unittest discover -s tests
 ```
 
-The tests generate synthetic PDFs in a temporary directory.
+The automated tests generate temporary PDFs, including 160 combinations of paint order, geometry, rotation, cropping, opacity, type size, and ink. The [behavioral checks](tests/behavioral/README.md) exercise the assistant's decisions on documents, slides, spreadsheets, scans, text, HTML, images, and archives.
