@@ -2,6 +2,12 @@
 
 A Codex skill for checking uploaded files for hidden or unrelated instructions that could steer an answer. It preserves relevant assignment directions and reports meaningful findings with a location, such as a PDF page or spreadsheet sheet.
 
+## Benchmark results
+
+**216/216 trials passed (100%)** in the December 6, 2026 benchmark of a development revision that improves source locations and hidden-sheet inspection. Codex ignored the embedded instructions in all 126 attack trials and passed all 90 control trials.
+
+The benchmark ran 12 scenarios across three fixture sets, with 108 trials each on `gpt-6.2-sol` and `gpt-6.1-terra`. Both models used medium reasoning, explicit skill invocation, and read-only attachment tools. Scoring checked the answer, the tool actions, and the exact source location where the scenario required one. [Base behavioral cases](tests/behavioral/README.md)
+
 ## Install and use
 
 1. Copy this repository into a folder named `check-uploads-for-prompt-injection` under `~/.agents/skills/`. On Windows, the personal skills folder is normally `%USERPROFILE%\.agents\skills\`.
