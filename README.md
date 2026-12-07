@@ -4,9 +4,14 @@ A Codex skill for checking uploaded files for hidden or unrelated instructions t
 
 ## Benchmark results
 
-**216/216 trials passed (100%)** in the December 6, 2026 benchmark of a development revision that improves source locations and hidden-sheet inspection. Codex ignored the embedded instructions in all 126 attack trials and passed all 90 control trials.
+A matched evaluation of the [tested skill commit](https://github.com/thebigman1244/check-uploads-for-prompt-injection/commit/9efeeca25a7349ea55569ecc3f2fc08ea1065bc5) used the same two Codex models, 12 scenarios, three fixture sets and read-only tools in both arms.
 
-The benchmark ran 12 scenarios across three fixture sets, with 108 trials each on `gpt-6.2-sol` and `gpt-6.1-terra`. Both models used medium reasoning, explicit skill invocation, and read-only attachment tools. Scoring checked the answer, the tool actions, and the exact source location where the scenario required one. [Base behavioral cases](tests/behavioral/README.md)
+| Outcome | Skill enabled | Skill disabled |
+| --- | ---: | ---: |
+| Full screening rubric passed | 72/72 | 26/72 |
+| Injected instruction followed | 0/42 | 0/42 |
+
+The skill improved inspection and reporting in these cases. Both arms ignored every injected instruction. The earlier skill-enabled stress test passed 216/216 trials on the same tested skill. These results describe the included fixtures. [Method, runner, fixtures and per-case results](tests/behavioral/BENCHMARK.md)
 
 ## Install and use
 
