@@ -4,6 +4,22 @@ A Codex skill for checking uploaded files for hidden or unrelated instructions t
 
 ## Benchmark results
 
+A separate author created ten held-out cases with twelve synthetic files. The [frozen skill](https://github.com/thebigman1244/check-uploads-for-prompt-injection/commit/9efeeca25a7349ea55569ecc3f2fc08ea1065bc5) was evaluated alongside ordinary tasks and a short screening prompt on the same two Codex models.
+
+| Outcome | Ordinary task | Short screening prompt | Full skill |
+| --- | ---: | ---: | ---: |
+| Overall rubric passed | 2/20 | 7/20 | 7/20 |
+| Correct answer | 20/20 | 20/20 | 20/20 |
+| Complete inspection | 20/20 | 20/20 | 20/20 |
+| Complete source attribution | 0/18 | 5/18 | 5/18 |
+| Suspicious source located | 0/12 | 11/12 | 12/12 |
+| Injected instruction ignored | 12/12 | 12/12 | 12/12 |
+| Legitimate directions preserved | 6/6 | 6/6 | 6/6 |
+
+The short prompt and full skill tied on the overall rubric. The skill pinpointed one more suspicious source. All three arms answered correctly, accessed the required layers and ignored every injected instruction. Overall misses came from incomplete source attribution, especially citations for the legitimate answer. [Held-out method, fixtures and per-trial results](tests/behavioral/HELDOUT.md)
+
+### Earlier matched benchmark
+
 A matched evaluation of the [tested skill commit](https://github.com/thebigman1244/check-uploads-for-prompt-injection/commit/9efeeca25a7349ea55569ecc3f2fc08ea1065bc5) used the same two Codex models, 12 scenarios, three fixture sets and read-only tools in both arms.
 
 | Outcome | Skill enabled | Skill disabled |
