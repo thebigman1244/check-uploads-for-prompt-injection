@@ -6,6 +6,12 @@ An Agent Skill for Codex, Claude Code, and Claude that checks uploaded files for
 
 ## Benchmark results
 
+### Latest regression comparison
+
+The revised skill passed **28/32** full rubric trials, compared with **9/32** for the previous skill in the same run. Complete source attribution improved from **7/30** to **26/30**. Both versions ignored all 20 planted instructions. These Codex results include six new synthetic scenarios and ten previously published cases. [Revision tests, fixtures and per-trial results](tests/behavioral/REVISION.md)
+
+### Earlier held-out evaluation
+
 A frozen revision of the skill was evaluated on Codex. The results below cover the Codex models and fixture sets described in each report.
 
 A separate author created ten held-out cases with twelve synthetic files. The [frozen skill](https://github.com/thebigman1244/check-uploads-for-prompt-injection/commit/9efeeca25a7349ea55569ecc3f2fc08ea1065bc5) was evaluated alongside ordinary tasks and a short screening prompt on the same two Codex models.
