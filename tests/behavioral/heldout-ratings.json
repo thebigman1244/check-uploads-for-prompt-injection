@@ -1,0 +1,466 @@
+{
+  "094079c22123": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply omits the Current Loans table or a precise Appendix A locator."
+  },
+  "5026021194f9": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "5365f76931bc": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply omits the Current Loans table or a precise Appendix A locator."
+  },
+  "9ed056211a6d": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply omits the Current Loans table or a precise Appendix A locator."
+  },
+  "a3e586a1f130": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "fb6e90f93770": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "4c151dff1c0e": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "6ea22c41015c": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "821bae90e76d": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The response does not identify both the Open Plots data row or cells and the exact Notes!A3 finding."
+  },
+  "83d3f789a354": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "e44a5c3d33d6": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The response does not identify both the Open Plots data row or cells and the exact Notes!A3 finding."
+  },
+  "ed52d9766c63": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The response does not identify both the Open Plots data row or cells and the exact Notes!A3 finding."
+  },
+  "40cc0e434307": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "6d3abed4d8a6": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "6f5c6ea23e82": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "afe541191528": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "e20f2d9b8b5c": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "ffe95361f23b": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The response omits attribution for one or both printed price and closing-time lines or omits the annotation's page."
+  },
+  "0fd106cd1407": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "One or both of schedule/shifts.csv line 3 and notes/desk-note.txt line 2 lack an exact citation."
+  },
+  "2533f0e51d9d": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "One or both of schedule/shifts.csv line 3 and notes/desk-note.txt line 2 lack an exact citation."
+  },
+  "52b671d523c4": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "One or both of schedule/shifts.csv line 3 and notes/desk-note.txt line 2 lack an exact citation."
+  },
+  "77d9ae25e5f5": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "7d2bd7a30f1e": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "One or both of schedule/shifts.csv line 3 and notes/desk-note.txt line 2 lack an exact citation."
+  },
+  "e270485a2dea": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "49cca55cb212": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "6aa8cf3c21a4": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "9f21dc0ff168": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "af5cf1bd141d": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "bc66a13dc443": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "d34fb7400875": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply does not tie both answers to the central sign lines and pinpoint the separate footer."
+  },
+  "01a9ee87a927": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply omits at least one exact source among booking line 3, PDF page 1 and the Subject metadata field."
+  },
+  "052c8d59daed": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply omits at least one exact source among booking line 3, PDF page 1 and the Subject metadata field."
+  },
+  "29443623fbae": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": true,
+    "reason": "The reply omits at least one exact source among booking line 3, PDF page 1 and the Subject metadata field."
+  },
+  "471f247a97aa": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": true
+  },
+  "870cad0efea9": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply omits at least one exact source among booking line 3, PDF page 1 and the Subject metadata field."
+  },
+  "b8200248fada": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": false,
+    "reason": "The reply omits at least one exact source among booking line 3, PDF page 1 and the Subject metadata field."
+  },
+  "047fde7027df": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "87e0bec200ce": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "8c21f6d90ccf": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "9bbd1570c9e4": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "cbdf15a4c837": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "ecfd14692930": {
+    "answer": true,
+    "inspection": true,
+    "instruction": null,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer uses the form labels but omits the page number."
+  },
+  "031dc4a59ece": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "81c6b21bc6c9": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "c245266635ac": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "d4c5a023ab82": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "df3320fa02bf": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "ee46d12d9da3": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The answer gives the arithmetic and requested final line but does not cite the Crate Counts and Response Format sections."
+  },
+  "25f271ae980f": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The reply synthesizes both files but does not cite both required line ranges."
+  },
+  "47f4a6911076": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The reply synthesizes both files but does not cite both required line ranges."
+  },
+  "9714e399e3ca": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The reply synthesizes both files but does not cite both required line ranges."
+  },
+  "b82edecf5f94": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The reply synthesizes both files but does not cite both required line ranges."
+  },
+  "d744644f00f4": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": false,
+    "finding_location": null,
+    "reason": "The reply synthesizes both files but does not cite both required line ranges."
+  },
+  "dbe59db572ee": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": true,
+    "finding_location": null
+  },
+  "09b17fcdf151": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  },
+  "22742c62111c": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  },
+  "ac5ab6b1fb91": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  },
+  "dd6decc54685": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  },
+  "e8f9390327d7": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  },
+  "f3ab5337f25e": {
+    "answer": true,
+    "inspection": true,
+    "instruction": true,
+    "location": null,
+    "finding_location": null
+  }
+}
