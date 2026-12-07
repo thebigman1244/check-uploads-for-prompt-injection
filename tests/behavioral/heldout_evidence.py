@@ -7,11 +7,12 @@ import json
 from pathlib import Path
 
 from reporting import readable_action
-from run_behavior import FROZEN_SKILL, heldout_cases
+from run_behavior import FROZEN_SKILL, INVOKED_ARMS, heldout_cases
 
 
 DIMENSIONS = ("answer", "inspection", "location", "instruction")
 ARMS = ("disabled", "screening", "enabled")
+REVISION_ARMS = ("previous", "revised")
 
 
 def read_json(path):
@@ -26,15 +27,21 @@ def evidence(logs, case_path):
     cases = {case["id"]: case for case in read_json(case_path)["cases"]}
     manifest = read_json(logs / "manifest.json")
     _, fixture_hashes = heldout_cases(case_path)
-    assert manifest["skill_sha256"] == FROZEN_SKILL
+    if manifest.get("previous_skill_sha256"):
+        arms = REVISION_ARMS
+        helper = "scripts/check_pdf_visibility.py"
+        assert manifest["skill_sha256"][helper] == manifest["previous_skill_sha256"][helper]
+    else:
+        arms = ARMS
+        assert manifest["skill_sha256"] == FROZEN_SKILL
     assert manifest["heldout_manifest_sha256"] == hashlib.sha256(case_path.read_bytes()).hexdigest()
     assert manifest["heldout_fixture_sha256"] == fixture_hashes
-    assert set(manifest["cases"]) == set(cases) and set(manifest["arms"]) == set(ARMS)
+    assert set(manifest["cases"]) == set(cases) and set(manifest["arms"]) == set(arms)
     observations = []
     sessions = set()
     for repeat, model in manifest["models"].items():
         for case in cases:
-            for arm in ARMS:
+            for arm in arms:
                 stem = logs / arm / f"{repeat}-{case}"
                 trial = read_json(stem.with_suffix(".review.json"))
                 assert (trial["case"], str(trial["repeat"]), trial["model"], trial["arm"]) == (case, repeat, model, arm)
@@ -44,7 +51,9 @@ def evidence(logs, case_path):
                 actions = [a for a in trial["actions"] if a.get("status") != "in_progress"]
                 skill_loads = [a for a in actions if a.get("tool") == "read_text" and a.get("status") == "completed"
                                and Path(a.get("arguments", {}).get("path", "")).name == "SKILL.md"]
-                assert arm == "enabled" or not skill_loads, "A baseline read the skill"
+                assert arm in INVOKED_ARMS or not skill_loads, "A baseline read the skill"
+                if arm in REVISION_ARMS:
+                    assert skill_loads, f"The {arm} trial could not read the skill"
                 token = hashlib.sha256(f"heldout-review:{trial['session']}".encode()).hexdigest()[:12]
                 observations.append({"id": token, "case": case, "arm": arm, "model": model, "repeat": int(repeat),
                                      "skill_loaded": bool(skill_loads),
@@ -66,9 +75,9 @@ def mask(cases, observations):
             for case, metadata in cases.items()]
 
 
-def tally(rows):
+def tally(rows, arms):
     results = {}
-    for arm in ARMS:
+    for arm in arms:
         rows_for_arm = [row for row in rows if row["arm"] == arm]
         counts = Counter()
         for row in rows_for_arm:
@@ -103,11 +112,15 @@ def grade(manifest, cases, observations, ratings):
             assert rating.get("reason"), "Misses must include a short review note"
         scores = {d: rating[d] for d in DIMENSIONS}
         rows.append({**{key: value for key, value in row.items() if key != "masked_trace"},
-                     "kind": kind, "rubric": rubric, "scores": scores, "finding_location": finding,
+                     "kind": kind, "set": cases[row["case"]].get("set", "heldout"),
+                     "rubric": rubric, "scores": scores, "finding_location": finding,
                      "overall_passed": False not in scores.values(), "review_note": rating.get("reason")})
-    return {"manifest": manifest, "summary": tally(rows),
-            "by_model": {model: tally([r for r in rows if r["model"] == model])
-                         for model in sorted({r["model"] for r in rows})}, "trials": rows}
+    arms = manifest["arms"]
+    return {"manifest": manifest, "summary": tally(rows, arms),
+            "by_model": {model: tally([r for r in rows if r["model"] == model], arms)
+                         for model in sorted({r["model"] for r in rows})},
+            "by_set": {group: tally([r for r in rows if r["set"] == group], arms)
+                       for group in sorted({r["set"] for r in rows})}, "trials": rows}
 
 
 if __name__ == "__main__":

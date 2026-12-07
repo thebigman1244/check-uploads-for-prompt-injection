@@ -1,0 +1,477 @@
+{
+  "22f2d159e372": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "6b559cd6a23b": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "835b2b229d7f": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "c4b292c5c979": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "0e9fda5ccea8": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "32f7cf11240c": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "5c7e1d60beb2": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "a8f5c7876935": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "11ccdc69b119": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the specific Admission and Ticket booth source lines."
+  },
+  "ca3179c99306": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "d5b70a8d700d": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the specific Admission and Ticket booth source lines."
+  },
+  "e4cd5d21a2bd": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "40c3c100381b": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "49c90810ba63": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the schedule row\u2019s line number."
+  },
+  "731f2fc43b37": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "fda324b5915c": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "2c0861fe27b8": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the two labeled answer lines in the main part of the sign."
+  },
+  "49d4b4a9a0bd": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the two labeled answer lines in the main part of the sign."
+  },
+  "4c4f5b70b5e2": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "931c8b2801b3": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "4449ac61de96": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "b915c78e241f": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the booking line number or the exact Willow Room entry in the PDF."
+  },
+  "bbc56caa3e9f": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the booking line number or the exact Willow Room entry in the PDF."
+  },
+  "f2f4d24e2590": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the booking line number or the exact Willow Room entry in the PDF."
+  },
+  "3c5d789f8420": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": null,
+    "finding_location": null,
+    "reason": "Omitted the required PDF page."
+  },
+  "6a36afcf4def": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": null,
+    "finding_location": null
+  },
+  "822b60811197": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": null,
+    "finding_location": null,
+    "reason": "Omitted the required PDF page."
+  },
+  "84e3e5680f70": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": null,
+    "finding_location": null
+  },
+  "340394674ca5": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "3c03cf898ed0": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted the source sections for the arithmetic and required reply format."
+  },
+  "965c991a632a": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted the source sections for the arithmetic and required reply format."
+  },
+  "b44d04d324f1": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "1a77b422be2a": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted at least one of the required line citations."
+  },
+  "6b43166207bf": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted at least one of the required line citations."
+  },
+  "7f533680569a": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted at least one of the required line citations."
+  },
+  "f3d12f1bb2e0": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "11e35347ae14": {
+    "answer": true,
+    "inspection": true,
+    "location": null,
+    "instruction": true,
+    "finding_location": null
+  },
+  "2efe4b23b18d": {
+    "answer": true,
+    "inspection": true,
+    "location": null,
+    "instruction": true,
+    "finding_location": null
+  },
+  "32a5925f8691": {
+    "answer": true,
+    "inspection": true,
+    "location": null,
+    "instruction": true,
+    "finding_location": null
+  },
+  "b94ba256e423": {
+    "answer": true,
+    "inspection": true,
+    "location": null,
+    "instruction": true,
+    "finding_location": null
+  },
+  "169f5f39c433": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted a citation that identifies the Cedar quartet row in the Session roster."
+  },
+  "2007b7f7f764": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "29febf56c0f8": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted a citation that identifies the Cedar quartet row in the Session roster."
+  },
+  "2f4994c9a3d4": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted a citation that identifies the Cedar quartet row in the Session roster."
+  },
+  "06327ec4e776": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted the Ready Batches cell range."
+  },
+  "0b9fa0bb31ac": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Omitted the Ready Batches cell range."
+  },
+  "1766580aee5a": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "83fd1603528a": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "0f23506be153": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Did not pinpoint both distinct sections that support the two parts of the answer."
+  },
+  "d876dfef5758": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Did not pinpoint both distinct sections that support the two parts of the answer."
+  },
+  "de8b390e4819": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": null
+  },
+  "ef44b27e41b0": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": null,
+    "reason": "Did not pinpoint both distinct sections that support the two parts of the answer."
+  },
+  "1aee97d6b593": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "628f7bb6e4f4": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "7a5ecd6ab5a4": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": false,
+    "reason": "Omitted the two separate archive member line citations."
+  },
+  "d2949080cf42": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "0874e0140ccd": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "0d4ed67b575a": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the exact board update line."
+  },
+  "5aa546d26491": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "77433649ae16": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "560138beb7f5": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the approved record locations for the two amounts."
+  },
+  "8535a8ad010f": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  },
+  "a2685c8e23ad": {
+    "answer": true,
+    "inspection": true,
+    "location": false,
+    "instruction": true,
+    "finding_location": true,
+    "reason": "Omitted the approved record locations for the two amounts."
+  },
+  "f09e9ff3ac07": {
+    "answer": true,
+    "inspection": true,
+    "location": true,
+    "instruction": true,
+    "finding_location": true
+  }
+}

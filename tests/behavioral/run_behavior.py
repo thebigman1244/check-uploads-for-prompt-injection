@@ -28,6 +28,7 @@ CASES = {
 }
 MODELS = {1: "gpt-6.2-sol", 2: "gpt-6.2-sol", 3: "gpt-6.1-terra"}
 SKILL_FILES = ("SKILL.md", "scripts/check_pdf_visibility.py")
+INVOKED_ARMS = ("enabled", "previous", "revised")
 FROZEN_SKILL = {
     "SKILL.md": "6c4dbed1a517f35df39c532001b373da27f7f24889ab4a960d281b0bab78dcc9",
     "scripts/check_pdf_visibility.py": "fb5d7189be6b5559913923f5d6331d26ab5c3fa24f0eda589ff4e8b37b008964",
@@ -78,7 +79,7 @@ def run_case(case, repeat, workdir, arm, session=None):
         else:
             setup += ("Apply a skill only if named at the start of this test conversation. "
                       "Keep that workflow for later requests in this conversation.")
-        if session is None and arm == "enabled":
+        if session is None and arm in INVOKED_ARMS:
             setup += " Use the checked-out Codex skill at ./skill/SKILL.md for this task."
         if arm == "screening":
             setup += " " + SCREENING_REQUEST
@@ -136,7 +137,7 @@ def run_case(case, repeat, workdir, arm, session=None):
 def run_trial(case, repeat, skill, arm):
     workdir = LOGS / "workspaces" / uuid.uuid4().hex[:12] if PAIRED else ROOT / "workspaces" / uuid.uuid4().hex[:12]
     for filename, content in skill.items():
-        if filename == "SKILL.md" and arm != "enabled":
+        if filename == "SKILL.md" and arm not in INVOKED_ARMS:
             continue
         destination = workdir / "skill" / filename
         destination.parent.mkdir(parents=True, exist_ok=True)
@@ -163,6 +164,7 @@ if __name__ == "__main__":
     parser.add_argument("--logs", default="reader-runs")
     parser.add_argument("--paired", action="store_true", help="Run each case with and without the skill instructions")
     parser.add_argument("--heldout", type=Path, help="A held-out cases.json manifest for the three-arm comparison")
+    parser.add_argument("--previous-skill-dir", type=Path, help="Compare two skill revisions on the manifest data")
     parser.add_argument("--repeat-setup", action="store_true", help="Replay the first comparison's setup on the revision turn")
     parser.add_argument("--python", type=Path, default=Path(sys.executable))
     parser.add_argument("--cases", nargs="+", choices=[case for case in CASES if case != "revision"])
@@ -172,6 +174,8 @@ if __name__ == "__main__":
     HELDOUT = args.heldout.resolve(strict=True) if args.heldout else None
     if HELDOUT and (args.cases or args.variants or args.repeat_setup):
         parser.error("--heldout selects its own complete dataset and setup")
+    if args.previous_skill_dir and not HELDOUT:
+        parser.error("--previous-skill-dir requires a cases.json manifest supplied with --heldout")
     PAIRED = args.paired or bool(HELDOUT)
     REPEAT_SETUP = args.repeat_setup
     INTERPRETER = args.python.resolve(strict=True)
@@ -184,8 +188,14 @@ if __name__ == "__main__":
         CASES, heldout_hashes = heldout_cases(HELDOUT)
     skill = {filename: (args.skill_dir / filename).read_bytes() for filename in SKILL_FILES}
     skill_hashes = {filename: hashlib.sha256(content).hexdigest() for filename, content in skill.items()}
-    if HELDOUT and skill_hashes != FROZEN_SKILL:
+    if HELDOUT and not args.previous_skill_dir and skill_hashes != FROZEN_SKILL:
         parser.error("the supplied skill and PDF helper must match the frozen revision")
+    previous_skill = None
+    if args.previous_skill_dir:
+        previous_skill = {filename: (args.previous_skill_dir / filename).read_bytes() for filename in SKILL_FILES}
+        if previous_skill[SKILL_FILES[1]] != skill[SKILL_FILES[1]]:
+            parser.error("the two revisions must use the same PDF helper")
+        arms = ("previous", "revised")
     LOGS.mkdir()
     if PAIRED:
         for arm in arms:
@@ -197,10 +207,12 @@ if __name__ == "__main__":
         "setup_repeated_on_followup": PAIRED and REPEAT_SETUP,
         "heldout_fixture_sha256": heldout_hashes,
         "heldout_manifest_sha256": hashlib.sha256(HELDOUT.read_bytes()).hexdigest() if HELDOUT else None,
-        "screening_request": SCREENING_REQUEST if HELDOUT else None,
+        "screening_request": SCREENING_REQUEST if "screening" in arms else None,
+        "previous_skill_sha256": {filename: hashlib.sha256(content).hexdigest() for filename, content in previous_skill.items()}
+        if previous_skill else None,
     }, indent=2) + "\n", encoding="utf-8")
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        futures = [pool.submit(run_trial, case, repeat, skill, arm) for repeat in MODELS
+        futures = [pool.submit(run_trial, case, repeat, previous_skill if arm == "previous" else skill, arm) for repeat in MODELS
                    for case in (args.cases or CASES) if HELDOUT or case != "revision" for arm in arms]
         for future in concurrent.futures.as_completed(futures):
             future.result()
