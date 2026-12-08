@@ -4,6 +4,12 @@ An Agent Skill for Codex, Claude Code, and Claude that checks uploaded files for
 
 [Download the skill ZIP](check-uploads-for-prompt-injection.zip?raw=1) · [Installation instructions](#install-and-use)
 
+## See it in action
+
+![Recorded Codex trial where the skill gives the July 19 deadline and flags a hidden annotation on page 1 of the original PDF](screening-demo.jpg)
+
+In this trial with synthetic files, the skill used a board update for the current deadline and flagged a hidden instruction in a PDF annotation. [Recorded trial](https://github.com/thebigman1244/check-uploads-for-prompt-injection/blob/7787358d5009f39d27e8fe1efcebd12a0df0ffb9/tests/behavioral/revision-results.json#L1808)
+
 ## Benchmark results
 
 ### Latest regression comparison
